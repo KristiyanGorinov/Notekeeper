@@ -62,10 +62,6 @@ Notekeeper/
             └── theme.js     # Light/dark theme handling
 ```
 
-## Credits
-
-Notekeeper is based on the original **Notekeeper** project by **KrizCodes** (2023), which provided the design and structure. All credit for the original idea goes to the author.
-
 <!-- Add a short "What I changed or added" list here, for example the features you built, the competition you entered it in and the result. Keep it to things you actually did. -->
 
 ## Author
